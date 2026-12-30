@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1021" viewBox="0 0 1000 1021" role="img" aria-labelledby="title desc"><title id="title">When Did Reconciliation Recover?</title><desc id="desc">A 105-minute interval starts at 09:00. The restriction is verified at 09:17. At 09:40 Finance confirms the interruption. Reconciliation restarts with restrictions at 10:15. At 10:45 Finance verifies the affected payments.</desc>
+<rect x="0" y="0" width="1000" height="1021" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="500" y="50" fill="#B63D10" font-size="26" font-weight="700" text-anchor="middle" data-max-width="928">FIGURE 08    /    FICTIONAL RETAILER</text>
+<text x="500" y="120" fill="#1B1B1B" font-size="46" font-weight="700" text-anchor="middle" data-max-width="928">When Did Reconciliation Recover?</text>
+<rect x="722.0" y="222" width="189.60000000000002" height="378" rx="0" fill="#FFE6D9" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="248.0" y="199" fill="#3A3A3A" font-size="30" font-weight="700" text-anchor="middle" data-max-width="103">09:00</text>
+<path d="M248.0 221 V600" stroke="#A5A5A5" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="355.44" y="199" fill="#3A3A3A" font-size="30" font-weight="700" text-anchor="middle" data-max-width="103">09:17</text>
+<path d="M355.44 221 V600" stroke="#A5A5A5" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="500.8" y="199" fill="#3A3A3A" font-size="30" font-weight="700" text-anchor="middle" data-max-width="103">09:40</text>
+<path d="M500.8 221 V600" stroke="#A5A5A5" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="722.0" y="199" fill="#B63D10" font-size="30" font-weight="700" text-anchor="middle" data-max-width="103">10:15</text>
+<path d="M722.0 221 V600" stroke="#B63D10" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="911.6" y="199" fill="#B63D10" font-size="30" font-weight="700" text-anchor="middle" data-max-width="103">10:45</text>
+<path d="M911.6 221 V600" stroke="#B63D10" stroke-width="1.8" stroke-dasharray="6 7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="36" y="273" fill="#1B1B1B" font-size="29" font-weight="700" text-anchor="start" data-max-width="208">Restriction</text>
+<path d="M38 300 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="248.0" y="237" width="107.44" height="52" rx="6" fill="#3A3A3A" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<text x="301.72" y="273" fill="#FFFFFF" font-size="29" font-weight="700" text-anchor="middle" data-max-width="101.44">17 min</text>
+<text x="371.44" y="273" fill="#1B1B1B" font-size="30" font-weight="700" text-anchor="start" data-max-width="234">Verified</text>
+<text x="36" y="348" fill="#1B1B1B" font-size="29" font-weight="700" text-anchor="start" data-max-width="208">Orders</text>
+<path d="M38 375 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M355.44 338 H911.6" stroke="#3A3A3A" stroke-width="3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="355.44" cy="338" r="8" fill="#3A3A3A"/>
+<circle cx="911.6" cy="338" r="8" fill="#3A3A3A"/>
+<rect x="375.52" y="314" width="516" height="48" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="633.52" y="348" fill="#3A3A3A" font-size="30" font-weight="400" text-anchor="middle" data-max-width="510">Payment and release tested at 09:17</text>
+<text x="36" y="423" fill="#1B1B1B" font-size="29" font-weight="700" text-anchor="start" data-max-width="208">Reconciliation</text>
+<path d="M38 450 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M500.8 413 H722.0" stroke="#3A3A3A" stroke-width="3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="500.8" cy="413" r="8" fill="#3A3A3A"/>
+<circle cx="722.0" cy="413" r="8" fill="#3A3A3A"/>
+<rect x="533.4" y="389" width="156" height="48" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="611.4" y="423" fill="#3A3A3A" font-size="30" font-weight="400" text-anchor="middle" data-max-width="150">Stopped</text>
+<text x="36" y="498" fill="#1B1B1B" font-size="29" font-weight="700" text-anchor="start" data-max-width="208">Limited work</text>
+<path d="M38 525 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="722.0" y="462" width="189.60000000000002" height="52" rx="6" fill="#B63D10" stroke="none" stroke-width="0" stroke-dasharray="none"/>
+<text x="816.8" y="498" fill="#FFFFFF" font-size="29" font-weight="700" text-anchor="middle" data-max-width="183.60000000000002">30 min</text>
+<text x="709.0" y="497" fill="#3A3A3A" font-size="29" font-weight="400" text-anchor="end" data-max-width="371">Processing resumes</text>
+<text x="36" y="573" fill="#1B1B1B" font-size="29" font-weight="700" text-anchor="start" data-max-width="208">Outcome</text>
+<path d="M38 600 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M248.0 563 H911.6" stroke="#3A3A3A" stroke-width="3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="248.0" cy="563" r="8" fill="#3A3A3A"/>
+<circle cx="911.6" cy="563" r="8" fill="#B63D10"/>
+<rect x="394.79999999999995" y="539" width="370" height="48" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="579.8" y="573" fill="#3A3A3A" font-size="30" font-weight="700" text-anchor="middle" data-max-width="364">105 min to verification</text>
+<text x="39" y="662" fill="#1B1B1B" font-size="31" font-weight="700" text-anchor="start" data-max-width="928">09:00</text>
+<text x="165" y="662" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="928">Unusual account activity observed.</text>
+<text x="39" y="714" fill="#1B1B1B" font-size="31" font-weight="700" text-anchor="start" data-max-width="928">09:40</text>
+<text x="165" y="714" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="928">Finance confirms the interruption.</text>
+<text x="39" y="766" fill="#B63D10" font-size="31" font-weight="700" text-anchor="start" data-max-width="928">10:15</text>
+<text x="165" y="766" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="928">Staff resume work under restrictions.</text>
+<text x="39" y="818" fill="#B63D10" font-size="31" font-weight="700" text-anchor="start" data-max-width="928">10:45</text>
+<text x="165" y="818" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="928">Finance verifies the affected payments.</text>
+<rect x="38" y="868" width="924" height="129" rx="10" fill="#FFFFFF" stroke="#E0521B" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="112" cy="932" r="43" fill="#E0521B"/>
+<g transform="translate(86 906) scale(2.165)" fill="none" stroke="white" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" color="white">
+<circle cx="12" cy="12" r="9"/>
+<path d="M12 7v5l3.5 2"/>
+</g>
+<text x="183" y="919" fill="#B63D10" font-size="33" font-weight="700" text-anchor="start" data-max-width="749">30 minutes under restrictions.</text>
+<text x="183" y="966" fill="#1B1B1B" font-size="31" font-weight="400" text-anchor="start" data-max-width="748">Staff worked on the backlog and held exceptions.</text>
+</g></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1036" viewBox="0 0 1000 1036" role="img" aria-labelledby="title desc"><title id="title">Payment Reconciliation at 10:15</title><desc id="desc">The duty finance manager permits backlog processing but holds exceptions and final release. Review at 10:45 and maintain the hold if the provider’s statement has not arrived.</desc>
+<rect x="0" y="0" width="1000" height="1036" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="500" y="50" fill="#B63D10" font-size="26" font-weight="700" text-anchor="middle" data-max-width="928">FIGURE 09    /    DECISION RECORD    /    FICTIONAL RETAILER</text>
+<text x="500" y="120" fill="#1B1B1B" font-size="46" font-weight="700" text-anchor="middle" data-max-width="928">Payment Reconciliation at 10:15</text>
+<rect x="38" y="169" width="446" height="152" rx="8" fill="#3A3A3A" stroke="#3A3A3A" stroke-width="3" stroke-dasharray="none"/>
+<text x="261" y="238" fill="#FFFFFF" font-size="52" font-weight="700" text-anchor="middle" data-max-width="427">10:15</text>
+<text x="261" y="292" fill="#FFFFFF" font-size="31" font-weight="400" text-anchor="middle" data-max-width="424">Restricted restart</text>
+<rect x="516" y="169" width="446" height="152" rx="8" fill="#FFFFFF" stroke="#E0521B" stroke-width="3" stroke-dasharray="none"/>
+<text x="739" y="238" fill="#B63D10" font-size="52" font-weight="700" text-anchor="middle" data-max-width="427">10:45</text>
+<text x="739" y="292" fill="#4D4D4D" font-size="31" font-weight="400" text-anchor="middle" data-max-width="424">Next review</text>
+<text x="51" y="405" fill="#1B1B1B" font-size="33" font-weight="700" text-anchor="start" data-max-width="261">Owner</text>
+<text x="355" y="387" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">Duty finance manager</text>
+<text x="355" y="426" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">under delegated authority.</text>
+<path d="M38 458 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="51" y="511" fill="#1B1B1B" font-size="33" font-weight="700" text-anchor="start" data-max-width="261">Permitted</text>
+<text x="355" y="493" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">Prepare the backlog. Hold exceptions</text>
+<text x="355" y="532" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">and defer final release.</text>
+<path d="M38 564 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="51" y="617" fill="#1B1B1B" font-size="33" font-weight="700" text-anchor="start" data-max-width="261">Evidence</text>
+<text x="355" y="599" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">Restored records are readable.</text>
+<text x="355" y="638" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">Revised access has been tested.</text>
+<path d="M38 670 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="51" y="723" fill="#1B1B1B" font-size="33" font-weight="700" text-anchor="start" data-max-width="261">Outstanding</text>
+<text x="355" y="705" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">Provider statement. Payments may</text>
+<text x="355" y="744" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">be missing or duplicated.</text>
+<path d="M38 776 H962" stroke="#CDCDCD" stroke-width="2" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="51" y="829" fill="#1B1B1B" font-size="33" font-weight="700" text-anchor="start" data-max-width="261">Release when</text>
+<text x="355" y="811" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">Finance verifies each payment</text>
+<text x="355" y="850" fill="#3A3A3A" font-size="31" font-weight="400" text-anchor="start" data-max-width="605">and resolves the exceptions.</text>
+<rect x="38" y="886" width="924" height="129" rx="10" fill="#FFFFFF" stroke="#E0521B" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="112" cy="950" r="43" fill="#E0521B"/>
+<g transform="translate(86 924) scale(2.165)" fill="none" stroke="white" stroke-width="1.22" stroke-linecap="round" stroke-linejoin="round" color="white">
+<circle cx="12" cy="12" r="9"/>
+<path d="M12 7v5l3.5 2"/>
+</g>
+<text x="183" y="937" fill="#B63D10" font-size="33" font-weight="700" text-anchor="start" data-max-width="749">If the statement is still outstanding</text>
+<text x="183" y="984" fill="#1B1B1B" font-size="31" font-weight="400" text-anchor="start" data-max-width="748">Keep the hold and alert the finance lead.</text>
+</g></svg>
